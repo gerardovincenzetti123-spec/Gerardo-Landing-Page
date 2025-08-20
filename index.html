@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-key="pageTitle">Soluciones Digitales | Consultoría y Desarrollo de Software</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-light fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#" data-key="navBrand">Soluciones Digitales</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#servicios" data-key="navServices">Servicios</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#proceso" data-key="navProcess">Nuestro Proceso</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#testimonios" data-key="navTestimonials">Testimonios</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link btn btn-primary text-white ms-lg-2" href="#contacto" data-key="navContact">Contacto</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="languageDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false" data-key="navLanguage">
+                            Idioma
+                        </a>
+                        <ul class="dropdown-menu" aria-labelledby="languageDropdown">
+                            <li><a class="dropdown-item" href="#" onclick="setLanguage('es')">Español</a></li>
+                            <li><a class="dropdown-item" href="#" onclick="setLanguage('en')">English</a></li>
+                            <li><a class="dropdown-item" href="#" onclick="setLanguage('pt')">Português</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero-section text-white text-center">
+        <div class="container">
+            <h1 class="display-4" data-key="heroTitle">Transformamos tus Ideas en Soluciones de Software</h1>
+            <p class="lead" data-key="heroSubtitle">Servicios de consultoría y desarrollo a la medida para impulsar la eficiencia de tu negocio.</p>
+            <a href="#contacto" class="btn btn-lg btn-light" data-key="heroButton">Solicita una Consulta Gratuita</a>
+        </div>
+    </header>
+
+    <!-- Services Section -->
+    <section id="servicios" class="py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 data-key="servicesTitle">Nuestros Servicios</h2>
+                <p class="lead" data-key="servicesSubtitle">Ofrecemos soluciones integrales para tus necesidades tecnológicas.</p>
+            </div>
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <div class="card text-center h-100">
+                        <div class="card-body">
+                            <h3 class="card-title" data-key="service1Title">Consultoría Estratégica</h3>
+                            <p class="card-text" data-key="service1Text">Analizamos tus procesos y te ayudamos a definir la mejor estrategia tecnológica para alcanzar tus objetivos.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card text-center h-100">
+                        <div class="card-body">
+                            <h3 class="card-title" data-key="service2Title">Desarrollo a Medida</h3>
+                            <p class="card-text" data-key="service2Text">Creamos aplicaciones web y sistemas de software robustos, escalables y diseñados específicamente para tu empresa o negocio.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card text-center h-100">
+                        <div class="card-body">
+                            <h3 class="card-title" data-key="service3Title">Modernización de Sistemas</h3>
+                            <p class="card-text" data-key="service3Text">Actualizamos tus sistemas heredados (legacy) a tecnologías modernas para mejorar el rendimiento y la seguridad.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Section -->
+    <section id="proceso" class="py-5 bg-light">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 data-key="processTitle">Nuestro Proceso</h2>
+                <p class="lead" data-key="processSubtitle">Un enfoque estructurado para garantizar el éxito de tu proyecto.</p>
+            </div>
+            <div class="row text-center">
+                <div class="col-md-3">
+                    <h4 data-key="processStep1Title">1. Descubrimiento</h4>
+                    <p data-key="processStep1Text">Entendemos tus metas y requerimientos a fondo.</p>
+                </div>
+                <div class="col-md-3">
+                    <h4 data-key="processStep2Title">2. Diseño y Planificación</h4>
+                    <p data-key="processStep2Text">Creamos un plan detallado y un diseño centrado en el usuario.</p>
+                </div>
+                <div class="col-md-3">
+                    <h4 data-key="processStep3Title">3. Desarrollo</h4>
+                    <p data-key="processStep3Text">Construimos tu solución con las mejores prácticas y tecnologías.</p>
+                </div>
+                <div class="col-md-3">
+                    <h4 data-key="processStep4Title">4. Despliegue y Soporte</h4>
+                    <p data-key="processStep4Text">Lanzamos el proyecto y ofrecemos soporte continuo.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonios" class="py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 data-key="testimonialsTitle">Lo que dicen nuestros clientes</h2>
+            </div>
+            <div class="row">
+                <div class="col-md-6 mx-auto text-center">
+                    <blockquote class="blockquote">
+                        <p data-key="testimonial1Text">"El equipo de Soluciones Digitales superó nuestras expectativas. Su profesionalismo y conocimiento técnico fueron clave para el éxito de nuestro proyecto."</p>
+                        <footer class="blockquote-footer" data-key="testimonial1Author">Juan Pérez, <cite title="Source Title">CEO de Empresa Ejemplo</cite></footer>
+                    </blockquote>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contacto" class="py-5 bg-light">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 data-key="contactTitle">¿Listo para Empezar?</h2>
+                <p class="lead" data-key="contactSubtitle">Ponte en contacto con nosotros para una consulta sin compromiso.</p>
+            </div>
+            <div class="row">
+                <div class="col-lg-8 mx-auto">
+                    <form>
+                        <div class="mb-3">
+                            <input type="text" class="form-control" data-key="contactFormName" placeholder="Nombre Completo" required>
+                        </div>
+                        <div class="mb-3">
+                            <input type="email" class="form-control" data-key="contactFormEmail" placeholder="Correo Electrónico" required>
+                        </div>
+                        <div class="mb-3">
+                            <textarea class="form-control" rows="5" data-key="contactFormMessage" placeholder="Cuéntanos sobre tu proyecto" required></textarea>
+                        </div>
+                        <div class="d-grid">
+                            <button type="submit" class="btn btn-primary btn-lg" data-key="contactFormButton">Enviar Mensaje</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-4 bg-dark text-white text-center">
+        <div class="container">
+            <p class="mb-0" data-key="footerText">Copyright &copy; 2025 Soluciones Digitales. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
